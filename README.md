@@ -32,7 +32,10 @@ My learning and practice repository from 2024, in Python and R.
 - A drug-discovery bioactivity workflow (ChEMBL, Lipinski descriptors, pIC50), followed from Chanin Nantasenamat's (Data Professor) computational drug discovery tutorial.
 
 ### [PeriodicTable](https://github.com/ricardolin44/PeriodicTable)
-Periodic Table Explorer — an interactive web application built with Next.js, TypeScript, and Tailwind CSS, using Three.js and Framer Motion. Detailed element cards, modal views, responsive design.
+Periodic Table Explorer ([live demo](https://periodic-table-ochre.vercel.app/periodic-table)), an interactive periodic table built with Next.js 14, TypeScript, Tailwind CSS and three.js (React Three Fiber).
+- Recolour the table by any property, drag a temperature slider to watch elements melt and boil, and open any element to see its properties and a 3D atom you can rotate.
+- Works on phones, tablets and desktops, supports full keyboard navigation, and passes an axe accessibility audit.
+- Serves the element data as a JSON API.
 
 ## 🎤 Research presentations (2026)
 
