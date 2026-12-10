@@ -37,7 +37,7 @@ Periodic Table Explorer — an interactive web application built with Next.js, T
 ## 🎤 Research presentations (2026)
 
 - *Elucidation of the Molecular Basis of CHD8-Associated ASD Pathogenesis Through Single-Cell Long-Read RNA-seq* — BMB2026 (49th Annual Meeting of the Molecular Biology Society of Japan), Yokohama — Science Pitch session and poster
-- *Isoform-Level Analysis of Public Transcriptome Data in CHD8-Haploinsufficient Models of Autism Spectrum Disorder* — CBI Society Annual Meeting 2026, Tokyo
+- *Isoform-Level Analysis of Public Transcriptome Data in CHD8-Haploinsufficient Models of Autism Spectrum Disorder* — CBI Society Annual Meeting 2026, Tokyo — code: [chd8-isoform-reanalysis](https://github.com/ricardolin44/chd8-isoform-reanalysis)
 - *Single-Cell Long-Read RNA-seq Analysis for CHD8-Related ASD* — Annual Meeting of the Japanese Society for Bioinformatics 2026, Sagamihara
 - Co-author: *Isoform Rhapsody: An Innovative Sequencing Method for Single-Cell Full-Length mRNA Profiling* — CBI 2026 / BMB2026
 
