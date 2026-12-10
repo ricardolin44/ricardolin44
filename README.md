@@ -33,8 +33,9 @@ Periodic Table Explorer — an interactive web application built with Next.js, T
 
 ## 📊 GitHub stats
 
-![Ricardo's GitHub stats](https://github-readme-stats.vercel.app/api?username=ricardolin44&show_icons=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ricardolin44&layout=compact)
+![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ricardolin44&theme=default)
+
+![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ricardolin44&theme=default) ![Contribution streak](https://streak-stats.demolab.com?user=ricardolin44)
 
 ## 🌱 Background in one paragraph
 
