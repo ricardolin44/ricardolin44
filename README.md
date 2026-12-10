@@ -18,6 +18,13 @@ My main work is computational: analysing single-cell long-read RNA-seq data to r
 
 ## 📂 Selected projects
 
+### [chd8-isoform-reanalysis](https://github.com/ricardolin44/chd8-isoform-reanalysis)
+Pipeline for an isoform- and splicing-level reanalysis of public CHD8 RNA-seq and ChIP-seq data. Work in progress: results will be released with the write-up. The question is whether loss of CHD8 changes *which isoforms* of a gene are expressed, not only how much, and whether those changes agree across independent datasets, developmental stages and models.
+- **RNA-seq:** STAR and Salmon, gene-level DESeq2, and splicing and isoform-switch analysis with rMATS, SUPPA2 and IsoformSwitchAnalyzeR. Isoform switching is tested on both GENCODE and a StringTie-assembled transcriptome, annotated with CPC2 and Pfam/HMMER.
+- **Checks on the results:** rMATS and SUPPA2 calls are matched by exact genomic coordinates. A permutation null reruns rMATS on shuffled sample labels and reuses cached junction counts, so each draw takes minutes instead of re-reading every BAM file.
+- **Engineering:** runs as Grid Engine task arrays on an HPC cluster, with guards against silent failures such as unpinned thread counts and missing output read as zero hits.
+- **Data:** eight public datasets, covering mouse Chd8 models from embryo to adult, human CHD8+/- cerebral organoids and CHD8 ChIP-seq.
+
 ### [Bioinformatics](https://github.com/ricardolin44/Bioinformatics)
 My learning and practice repository from 2024, in Python and R.
 - **Survey-shortening classifier** (`Projects/MedicalExamination`), my own ML project: compares random forest, k-NN and SVM by 5-fold cross-validated macro AUC on about 1,080 responses to a 93-question survey. It tunes the random forest with grid search, ranks the questions by feature importance, and finds how few questions are needed to reach 0.90 AUC.
