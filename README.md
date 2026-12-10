@@ -22,9 +22,6 @@ My main work is computational: analysing single-cell long-read RNA-seq data to r
 ### [Bioinformatics](https://github.com/ricardolin44/Bioinformatics)
 Analysis repository in Python and R — bulk RNA-seq and single-cell RNA-seq analysis (including PCA and visualisation), bioimaging, Rosalind problem solving, and applied ML projects: a drug-discovery bioactivity workflow (bioactivity data, model, predicted structure) and a medical-examination ML model.
 
-### [MachineLearning](https://github.com/ricardolin44/MachineLearning)
-Machine learning practice, starting with image classification.
-
 ### [PeriodicTable](https://github.com/ricardolin44/PeriodicTable)
 Periodic Table Explorer — an interactive web application built with Next.js, TypeScript, and Tailwind CSS, using Three.js and Framer Motion. Detailed element cards, modal views, responsive design.
 
