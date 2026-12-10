@@ -19,7 +19,10 @@ My main work is computational: analysing single-cell long-read RNA-seq data to r
 ## 📂 Selected projects
 
 ### [Bioinformatics](https://github.com/ricardolin44/Bioinformatics)
-Analysis repository in Python and R — bulk RNA-seq and single-cell RNA-seq analysis (including PCA and visualisation), bioimaging, Rosalind problem solving, and applied ML projects: a drug-discovery bioactivity workflow (bioactivity data, model, predicted structure) and a medical-examination ML model.
+My learning and practice repository from 2024, in Python and R.
+- **Survey-shortening classifier** (`Projects/MedicalExamination`), my own ML project: compares random forest, k-NN and SVM by 5-fold cross-validated macro AUC on about 1,080 responses to a 93-question survey. It tunes the random forest with grid search, ranks the questions by feature importance, and finds how few questions are needed to reach 0.90 AUC.
+- Practice with bulk and single-cell RNA-seq analysis (DESeq2, Seurat, Scanpy: PCA, clustering, UMAP, marker genes) on standard tutorial datasets, plus bioimaging with Fiji and Rosalind problem solving.
+- A drug-discovery bioactivity workflow (ChEMBL, Lipinski descriptors, pIC50), followed from Chanin Nantasenamat's (Data Professor) computational drug discovery tutorial.
 
 ### [PeriodicTable](https://github.com/ricardolin44/PeriodicTable)
 Periodic Table Explorer — an interactive web application built with Next.js, TypeScript, and Tailwind CSS, using Three.js and Framer Motion. Detailed element cards, modal views, responsive design.
@@ -31,17 +34,9 @@ Periodic Table Explorer — an interactive web application built with Next.js, T
 - *Single-Cell Long-Read RNA-seq Analysis for CHD8-Related ASD* — Annual Meeting of the Japanese Society for Bioinformatics 2026, Sagamihara
 - Co-author: *Isoform Rhapsody: An Innovative Sequencing Method for Single-Cell Full-Length mRNA Profiling* — CBI 2026 / BMB2026
 
-## 📊 GitHub stats
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ricardolin44&theme=default" alt="Profile details" />
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ricardolin44&theme=default" alt="Repos per language" /> <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ricardolin44&theme=default" alt="Most commit language" />
-
-<img src="https://streak-stats.demolab.com?user=ricardolin44" alt="Contribution streak" />
-
 ## 🌱 Background in one paragraph
 
-International student from Indonesia in Japan since 2020 (MEXT scholar). Engineering training at Miyakonojo Kosen and Science Tokyo (B.Eng., Life Science and Technology; Takamiya Prize, top-10 faculty award), software engineer intern at Akari Inc., now a Master's researcher returning to my degree program through 2028.
+International student from Indonesia in Japan since 2020 (MEXT scholar). Engineering training at Miyakonojo Kosen and Science Tokyo (B.Eng., Life Science and Technology; Takamiya Prize, top-10 faculty award), software engineer intern at Akari Inc., now a Master's researcher in the Shimizu Lab (through March 2028).
 
 ## 📫 Reach me
 
