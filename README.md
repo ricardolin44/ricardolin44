@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Ricardo 👋
 
-<!--
-**ricardolin44/ricardolin44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Master's student researcher in AI Systems Medicine at Institute of Science Tokyo (Science Tokyo)** — I apply machine learning, data science, and software engineering to large-scale biological data.
 
-Here are some ideas to get you started:
+My main work is computational: analysing single-cell long-read RNA-seq data to resolve full-length isoforms in CHD8-associated autism, supported by wet-lab disease modelling (CHD8 knockout iPS cells and brain organoids). I taught myself programming, worked as a software engineer intern for 1.5 years, and hold a Certified Bioinformatics Engineer credential (Japanese Society for Bioinformatics).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Research focus
+
+- **Machine learning & data science for genomics** — isoform-level analysis of single-cell transcriptome data at scale
+- **Single-cell long-read RNA-seq** — full-length isoform resolution that short-read, bulk sequencing cannot provide
+- **Computational disease modelling** — CHD8-associated autism spectrum disorder
+- Affiliation: Shimizu Lab, Department of AI Systems Medicine, M&D Data Science Center — [lab profile](https://shimizuhideyuki-lab.org/ricardo/)
+
+## 🛠️ Technical skills
+
+**Programming:** Python · R · TypeScript · JavaScript
+**ML / data:** machine learning model building and evaluation · bulk and single-cell RNA-seq analysis pipelines · data analysis and visualisation (pandas, Streamlit)
+**Software engineering:** Next.js · React · Tailwind CSS · Git / GitHub — professional internship experience building a DX solution web application (Akari Inc., Sep 2024 – Mar 2026)
+
+## 📂 Selected projects
+
+### [Bioinformatics](https://github.com/ricardolin44/Bioinformatics)
+Analysis repository in Python and R — bulk RNA-seq and single-cell RNA-seq analysis (including PCA and visualisation), bioimaging, Rosalind problem solving, and applied ML projects: a drug-discovery bioactivity workflow (bioactivity data, model, predicted structure) and a medical-examination ML model.
+
+### [MachineLearning](https://github.com/ricardolin44/MachineLearning)
+Machine learning practice, starting with image classification.
+
+### [PeriodicTable](https://github.com/ricardolin44/PeriodicTable)
+Periodic Table Explorer — an interactive web application built with Next.js, TypeScript, and Tailwind CSS, using Three.js and Framer Motion. Detailed element cards, modal views, responsive design.
+
+## 🎤 Research presentations (2026)
+
+- *Elucidation of the Molecular Basis of CHD8-Associated ASD Pathogenesis Through Single-Cell Long-Read RNA-seq* — BMB2026 (49th Annual Meeting of the Molecular Biology Society of Japan), Yokohama — Science Pitch session and poster
+- *Isoform-Level Analysis of Public Transcriptome Data in CHD8-Haploinsufficient Models of Autism Spectrum Disorder* — CBI Society Annual Meeting 2026, Tokyo
+- *Single-Cell Long-Read RNA-seq Analysis for CHD8-Related ASD* — Annual Meeting of the Japanese Society for Bioinformatics 2026, Sagamihara
+- Co-author: *Isoform Rhapsody: An Innovative Sequencing Method for Single-Cell Full-Length mRNA Profiling* — CBI 2026 / BMB2026
+
+## 📊 GitHub stats
+
+![Ricardo's GitHub stats](https://github-readme-stats.vercel.app/api?username=ricardolin44&show_icons=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ricardolin44&layout=compact)
+
+## 🌱 Background in one paragraph
+
+International student from Indonesia in Japan since 2020 (MEXT scholar). Engineering training at Miyakonojo Kosen and Science Tokyo (B.Eng., Life Science and Technology; Takamiya Prize, top-10 faculty award), software engineer intern at Akari Inc., now a Master's researcher returning to my degree program through 2028.
+
+## 📫 Reach me
+
+- LinkedIn: https://www.linkedin.com/in/ricardo-a2a627190
+- Lab page: https://shimizuhideyuki-lab.org/ricardo/
