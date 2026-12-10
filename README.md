@@ -6,7 +6,6 @@ My main work is computational: analysing single-cell long-read RNA-seq data to r
 
 ## 🔬 Research focus
 
-- **Machine learning & data science for genomics** — isoform-level analysis of single-cell transcriptome data at scale
 - **Single-cell long-read RNA-seq** — full-length isoform resolution that short-read, bulk sequencing cannot provide
 - **Machine learning & data science for genomics** — isoform-level transcriptome analysis of CHD8-associated autism, supported by CHD8 knockout iPS cell and brain organoid models
 - Affiliation: Shimizu Lab, Department of AI Systems Medicine, M&D Data Science Center — [lab profile](https://shimizuhideyuki-lab.org/ricardo/)
