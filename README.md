@@ -7,14 +7,16 @@ My main work is computational: analysing single-cell long-read RNA-seq data to r
 ## 🔬 Research focus
 
 - **Single-cell long-read RNA-seq** — full-length isoform resolution that short-read, bulk sequencing cannot provide
-- **Machine learning & data science for genomics** — isoform-level transcriptome analysis of CHD8-associated autism, supported by CHD8 knockout iPS cell and brain organoid models
+- **Isoform and splicing analysis** — isoform-level transcriptome analysis of CHD8-associated autism across public datasets, supported by CHD8 knockout iPS cell and brain organoid models
 - Affiliation: Shimizu Lab, Department of AI Systems Medicine, M&D Data Science Center — [lab profile](https://shimizuhideyuki-lab.org/ricardo/)
 
 ## 🛠️ Technical skills
 
-**Programming:** Python · R · TypeScript · JavaScript
-**ML / data:** machine learning model building and evaluation · bulk and single-cell RNA-seq analysis pipelines · data analysis and visualisation (pandas, Streamlit)
-**Software engineering:** Next.js · React · Tailwind CSS · Git / GitHub — professional internship experience building a DX solution web application (Akari Inc., Sep 2024 – Mar 2026)
+- **Programming:** Python · R · Bash · TypeScript · JavaScript
+- **Bioinformatics:** STAR · Salmon · featureCounts · DESeq2 · rMATS · SUPPA2 · IsoformSwitchAnalyzeR · StringTie · bowtie2 · MACS2 · Seurat · Scanpy
+- **Computing:** HPC batch pipelines (Grid Engine task arrays) · conda · Git / GitHub
+- **ML / data:** scikit-learn (model comparison, cross-validation, hyperparameter tuning) · pandas · Streamlit
+- **Software engineering:** Next.js · React · Tailwind CSS · three.js — 1.5-year internship building a DX solution web application (Akari Inc., Sep 2024 – Mar 2026)
 
 ## 📂 Selected projects
 
@@ -27,7 +29,7 @@ Pipeline for an isoform- and splicing-level reanalysis of public CHD8 RNA-seq an
 
 ### [Bioinformatics](https://github.com/ricardolin44/Bioinformatics)
 My learning and practice repository from 2024, in Python and R.
-- **Survey-shortening classifier** (`Projects/MedicalExamination`), my own ML project: compares random forest, k-NN and SVM by 5-fold cross-validated macro AUC on about 1,080 responses to a 93-question survey. It tunes the random forest with grid search, ranks the questions by feature importance, and finds how few questions are needed to reach 0.90 AUC.
+- **Survey-shortening classifier** (`Projects/MedicalExamination`), my own ML project: compares random forest, k-NN and SVM by 5-fold cross-validated macro AUC on about 1,080 responses to a 93-question survey. It tunes the random forest with grid search, ranks the questions by feature importance, and estimates how few questions are needed to reach 0.90 AUC.
 - Practice with bulk and single-cell RNA-seq analysis (DESeq2, Seurat, Scanpy: PCA, clustering, UMAP, marker genes) on standard tutorial datasets, plus bioimaging with Fiji and Rosalind problem solving.
 - A drug-discovery bioactivity workflow (ChEMBL, Lipinski descriptors, pIC50), followed from Chanin Nantasenamat's (Data Professor) computational drug discovery tutorial.
 
